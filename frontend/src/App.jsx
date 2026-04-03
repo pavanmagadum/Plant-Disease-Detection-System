@@ -21,19 +21,17 @@ const App = () => {
     try {
       // Connecting to the backend at port 8000
       const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
-      const response = await axios.post(`${API_URL}/predict`, formData, {
-        headers: {
-          'Content-Type': 'multipart/form-data',
-        },
-      });
+      const response = await axios.post(`${API_URL}/predict`, formData);
 
       if (response.data.status === 'success') {
         setPrediction(response.data.data);
       } else {
-        setError(response.data.error || "Something went wrong.");
+        const errorDetail = response.data.detail || response.data.error || "Unknown response error.";
+        setError(typeof errorDetail === 'object' ? JSON.stringify(errorDetail) : errorDetail);
       }
     } catch (err) {
-      setError(err.response?.data?.detail || "Server error. Please check if FastAPI is running on port 8000.");
+      const serverError = err.response?.data?.detail || err.message;
+      setError(typeof serverError === 'object' ? JSON.stringify(serverError) : serverError);
     } finally {
       setLoading(false);
     }
