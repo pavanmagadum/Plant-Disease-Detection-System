@@ -1,0 +1,44 @@
+{
+  "Apple___Apple_scab": {
+    "plant": "Apple",
+    "disease": "Apple Scab",
+    "organic": "Prune infected branches. Apply neem oil or copper-based soaps.",
+    "chemical": "Use fungicides containing chlorothalonil or thiophanate-methyl.",
+    "prevention": "Remove fallen leaves in autumn to reduce source of spores."
+  },
+  "Apple___Black_rot": {
+    "plant": "Apple",
+    "disease": "Black Rot",
+    "organic": "Remove mummified fruit and cankered branches.",
+    "chemical": "Captan or sulfur-based sprays during the growing season.",
+    "prevention": "Prune during dormancy and maintain tree vigor."
+  },
+  "Apple___healthy": {
+    "plant": "Apple",
+    "disease": "Healthy",
+    "organic": "Continue organic fertilizer use.",
+    "chemical": "No chemical treatment required.",
+    "prevention": "Monitor regularly for early signs of pests."
+  },
+  "Corn___Common_rust": {
+    "plant": "Corn",
+    "disease": "Common Rust",
+    "organic": "Improve drainage and spacing for better air flow.",
+    "chemical": "Apply pyraclostrobin or azoxystrobin early.",
+    "prevention": "Plant resistant hybrid varieties."
+  },
+  "Tomato___Early_blight": {
+    "plant": "Tomato",
+    "disease": "Early Blight",
+    "organic": "Use compost mulch and strip lower leaves to prevent splash-back.",
+    "chemical": "Copper-based fungicides or Daconil.",
+    "prevention": "Rotate crops every 3 years. Avoid overhead watering."
+  },
+  "Tomato___healthy": {
+    "plant": "Tomato",
+    "disease": "Healthy",
+    "organic": "Maintain healthy soil with compost.",
+    "chemical": "No chemicals needed.",
+    "prevention": "Regularly prune suckers for optimal airflow."
+  }
+}
