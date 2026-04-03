@@ -20,7 +20,8 @@ const App = () => {
 
     try {
       // Connecting to the backend at port 8000
-      const response = await axios.post('http://localhost:8000/predict', formData, {
+      const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
+      const response = await axios.post(`${API_URL}/predict`, formData, {
         headers: {
           'Content-Type': 'multipart/form-data',
         },
